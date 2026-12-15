@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" font-family="Georgia, serif">
+<rect width="720" height="400" fill="#f3e9d2"/>
+<text x="40" y="46" font-size="24" fill="#3a2e22">ARA 642 — Aprovador de Fluxos</text>
+<text x="40" y="74" font-size="15" fill="#7a6a53">demo local: 5 pedidos · 19 registros na trilha · cadeia de hashes válida</text>
+<text x="40" y="124" font-size="15" fill="#3a2e22">aprovados</text>
+<rect x="240" y="108" width="133" height="22" rx="4" fill="#2e7d4f"/>
+<text x="385" y="124" font-size="15" fill="#3a2e22">1</text>
+<text x="40" y="162" font-size="15" fill="#3a2e22">recusados</text>
+<rect x="240" y="146" width="133" height="22" rx="4" fill="#b03a2e"/>
+<text x="385" y="162" font-size="15" fill="#3a2e22">1</text>
+<text x="40" y="200" font-size="15" fill="#3a2e22">aguardando</text>
+<rect x="240" y="184" width="400" height="22" rx="4" fill="#c9932b"/>
+<text x="652" y="200" font-size="15" fill="#3a2e22">3</text>
+<text x="40" y="238" font-size="15" fill="#3a2e22">vencidos/escalonados</text>
+<rect x="240" y="222" width="133" height="22" rx="4" fill="#6b4e8e"/>
+<text x="385" y="238" font-size="15" fill="#3a2e22">1</text>
+<text x="40" y="276" font-size="15" fill="#3a2e22">decisões rejeitadas</text>
+<rect x="240" y="260" width="133" height="22" rx="4" fill="#7a6a53"/>
+<text x="385" y="276" font-size="15" fill="#3a2e22">1</text>
+<g transform="rotate(-8 600 330)"><rect x="520" y="306" width="160" height="48" rx="6" fill="none" stroke="#2e7d4f" stroke-width="4"/><text x="600" y="337" font-size="20" fill="#2e7d4f" text-anchor="middle" font-weight="bold">APROVADO</text></g>
+</svg>
