@@ -1,0 +1,164 @@
+{
+  "agora": "2026-12-15T12:00",
+  "fluxos": [
+    {
+      "id": "compras",
+      "nome": "Compras acima de R$ 5 mil",
+      "etapas": [
+        {
+          "nome": "Gestor direto",
+          "aprovadores": [
+            "Marina",
+            "Paulo"
+          ],
+          "quorum": 1,
+          "prazo_horas": 24,
+          "escalonar_para": "Diretoria"
+        },
+        {
+          "nome": "Financeiro",
+          "aprovadores": [
+            "Rui",
+            "Sofia",
+            "Téo"
+          ],
+          "quorum": 2,
+          "prazo_horas": 48,
+          "escalonar_para": "Diretoria"
+        }
+      ]
+    },
+    {
+      "id": "ferias",
+      "nome": "Férias e folgas",
+      "etapas": [
+        {
+          "nome": "Gestor direto",
+          "aprovadores": [
+            "Marina"
+          ],
+          "quorum": 1,
+          "prazo_horas": 72,
+          "escalonar_para": "RH"
+        }
+      ]
+    },
+    {
+      "id": "contratos",
+      "nome": "Contratos",
+      "etapas": [
+        {
+          "nome": "Jurídico",
+          "aprovadores": [
+            "Lia",
+            "Otávio"
+          ],
+          "quorum": 2,
+          "prazo_horas": 24,
+          "escalonar_para": "Diretoria"
+        },
+        {
+          "nome": "Assinatura da diretoria",
+          "aprovadores": [
+            "Diretoria"
+          ],
+          "quorum": 1,
+          "prazo_horas": 24,
+          "escalonar_para": "Conselho"
+        }
+      ]
+    }
+  ],
+  "pedidos": [
+    {
+      "id": "p1",
+      "fluxo": "compras",
+      "titulo": "Notebook para a equipe de campo",
+      "solicitante": "Ana",
+      "valor": 8400,
+      "criado_em": "2026-12-14T09:00"
+    },
+    {
+      "id": "p2",
+      "fluxo": "ferias",
+      "titulo": "Férias de janeiro (15 dias)",
+      "solicitante": "Bruno",
+      "criado_em": "2026-12-15T08:30"
+    },
+    {
+      "id": "p3",
+      "fluxo": "compras",
+      "titulo": "Cadeira gamer para o escritório",
+      "solicitante": "Caio",
+      "valor": 6200,
+      "criado_em": "2026-12-14T10:00"
+    },
+    {
+      "id": "p4",
+      "fluxo": "contratos",
+      "titulo": "Contrato de manutenção predial",
+      "solicitante": "Duda",
+      "criado_em": "2026-12-13T09:00"
+    },
+    {
+      "id": "p5",
+      "fluxo": "compras",
+      "titulo": "Servidor de backup local",
+      "solicitante": "Ana",
+      "valor": 15900,
+      "criado_em": "2026-12-15T09:00"
+    }
+  ],
+  "decisoes": [
+    {
+      "pedido": "p1",
+      "aprovador": "Marina",
+      "decisao": "aprovado",
+      "quando": "2026-12-14T11:00",
+      "comentario": "dentro do orçamento"
+    },
+    {
+      "pedido": "p1",
+      "aprovador": "Rui",
+      "decisao": "aprovado",
+      "quando": "2026-12-14T15:00"
+    },
+    {
+      "pedido": "p1",
+      "aprovador": "Sofia",
+      "decisao": "aprovado",
+      "quando": "2026-12-14T16:30"
+    },
+    {
+      "pedido": "p3",
+      "aprovador": "Paulo",
+      "decisao": "recusado",
+      "quando": "2026-12-14T13:00",
+      "comentario": "fora da política de compras"
+    },
+    {
+      "pedido": "p4",
+      "aprovador": "Lia",
+      "decisao": "aprovado",
+      "quando": "2026-12-13T14:00"
+    },
+    {
+      "pedido": "p5",
+      "aprovador": "Marina",
+      "decisao": "aprovado",
+      "quando": "2026-12-15T10:00"
+    },
+    {
+      "pedido": "p5",
+      "aprovador": "Rui",
+      "decisao": "aprovado",
+      "quando": "2026-12-15T11:00"
+    },
+    {
+      "pedido": "p2",
+      "aprovador": "Caio",
+      "decisao": "aprovado",
+      "quando": "2026-12-15T09:00"
+    }
+  ]
+}
